@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotion Mirror</title>
+  <style>
+    body {
+      text-align: center;
+      background: #fafafa;
+      font-family: Arial;
+        transition: background-color 0.5s ease;
+    }
+    video {
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    #emotionText {
+      margin-top: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+  </style>
+<script defer src="face-api.min.js"></script>
+<script defer src="script.js"></script>
+
+</head>
+<body>
+  <h1>Emotion Mirror 😄</h1>
+  <video id="camera" width="640" height="480" autoplay muted></video>
+  <div id="emotionText">Detecting emotion...</div>
+</body>
+</html>
